@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khoirun Ni’mah — Portofolio Mahasiswa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-dot"></span>
+        <span>Khoirun Ni’mah</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-i18n="nav_about">Tentang</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Proyek</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">Keahlian</a></li>
+        <li><a href="#experience" data-i18n="nav_exp">Pengalaman</a></li>
+        <li><a href="#committee" data-i18n="nav_committee">Kepanitiaan</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Kontak</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <div class="lang-switch" id="langSwitch" data-lang="id" role="group" aria-label="Language switch">
+          <div class="lang-slider"></div>
+          <button class="lang-btn" data-set="id" type="button">ID</button>
+          <button class="lang-btn" data-set="en" type="button">EN</button>
+        </div>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="lang-fade" id="mainContent">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="status-badge">
+              <span class="pulse-dot"></span>
+              <span data-i18n="hero_badge">Mahasiswa D4 Kearsipan &amp; Informasi Digital • UNAIR</span>
+            </div>
+            <h1>Khoirun Ni’mah</h1>
+            <div class="hero-role">
+              <span id="typingText"></span><span class="cursor-blink"></span>
+            </div>
+            <p class="hero-desc" data-i18n="hero_desc">
+              Mahasiswa D4 Kearsipan dan Informasi Digital yang adaptif dengan minat kuat pada penulisan terstruktur, dokumentasi teknis, dan perancangan sistem informasi. Memadukan pengalaman kepemimpinan sebagai Ketua Himpunan Mahasiswa dengan ketelitian tinggi untuk menghasilkan solusi dokumentasi dan pengarsipan digital yang terorganisasi.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary" data-i18n="btn_view_projects">Lihat Proyek</a>
+              <a href="#contact" class="btn btn-outline" data-i18n="btn_contact">Hubungi Saya</a>
+            </div>
+          </div>
+
+          <!-- Profile Card with Larger Photo Frame -->
+          <aside class="profile-card">
+            <div class="profile-photo-wrap">
+              <!-- Ganti src="foto.jpg" dengan nama file foto Anda di folder yang sama -->
+              <img src="images/foto profil new.jpeg" alt="Foto Khoirun Ni’mah" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="profile-photo-fallback" style="display:flex;">
+              </div>
+              <div class="photo-caption-pill">
+                <span class="caption-dot"></span>
+                <span>D4 KID</span>
+                <span class="caption-sub" data-i18n="card_degree">Sarjana Terapan</span>
+              </div>
+            </div>
+
+            <div class="profile-card-footer">
+              <div>
+                <small data-i18n="card_major_label">Program Studi</small>
+                <strong data-i18n="card_major_val">Kearsipan &amp; Informasi Digital</strong>
+              </div>
+              <span class="intern-badge" data-i18n="card_intern">Terbuka Magang</span>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Animated Stats Strip -->
+        <div class="stats-strip reveal">
+          <div class="stat-box">
+            <div class="stat-num" data-target="60" data-suffix="+">0</div>
+            <div class="stat-label" data-i18n="stat_members">Pengurus Himpunan Dipimpin</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" data-target="8" data-suffix="">0</div>
+            <div class="stat-label" data-i18n="stat_programs">Program Kerja Utama</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" data-target="500" data-suffix="+">0</div>
+            <div class="stat-label" data-i18n="stat_participants">Peserta Terjangkau</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" data-target="12" data-suffix="">0</div>
+            <div class="stat-label" data-i18n="stat_committees">Pengalaman Kepanitiaan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow" data-i18n="eyebrow_about">01. Profil &amp; Akademik</div>
+          <h2 data-i18n="title_about">Tentang Saya &amp; Pendidikan</h2>
+          <p data-i18n="sub_about">Latar belakang akademik, fokus bidang studi, dan perjalanan pendidikan saya.</p>
+        </div>
+
+        <div class="two-col">
+          <div class="card reveal">
+            <h3 style="margin-bottom: 12px;" data-i18n="about_card_title">Ringkasan Profil</h3>
+            <p style="color: var(--text-muted); margin-bottom: 14px;" data-i18n="about_p1">
+              Saya adalah mahasiswa Program Studi D4 Kearsipan dan Informasi Digital di Universitas Airlangga (IPK 3,52/4,00) yang berfokus pada penulisan terstruktur, dokumentasi teknis, serta perancangan dan pengembangan sistem informasi dasar.
+            </p>
+            <p style="color: var(--text-muted);" data-i18n="about_p2">
+              Melalui peran aktif sebagai Ketua Himpunan Mahasiswa Kearsipan dan Informasi Digital, staf BEM Fakultas Vokasi, dan berbagai posisi Penanggung Jawab (PIC) kepanitiaan, saya terbiasa mengelola koordinasi tim, administrasi resmi, serta pemecahan masalah secara terstruktur.
+            </p>
+          </div>
+
+          <div class="card reveal">
+            <h3 style="margin-bottom: 18px;" data-i18n="edu_card_title">Riwayat Pendidikan</h3>
+            <div class="edu-item">
+              <div class="edu-period" data-i18n="edu1_period">Agu 2024 – Sekarang</div>
+              <h4>Universitas Airlangga</h4>
+              <p data-i18n="edu1_desc">D4 Kearsipan dan Informasi Digital — IPK: 3,52/4,00 • Surabaya, Indonesia</p>
+            </div>
+            <div class="edu-item">
+              <div class="edu-period" data-i18n="edu2_period">Jun 2021 – Mei 2024</div>
+              <h4>SMA Negeri 1 Demak</h4>
+              <p data-i18n="edu2_desc">Matematika dan Ilmu Pengetahuan Alam (MIPA) • Demak, Indonesia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Practicum -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-head section-head-center reveal">
+          <div class="section-eyebrow" data-i18n="eyebrow_projects">02. Proyek &amp; Praktikum</div>
+          <h2 data-i18n="title_projects">Proyek Kearsipan Digital &amp; Perancangan Sistem Informasi</h2>
+          <p data-i18n="sub_projects">Filter berdasarkan kategori atau klik kartu untuk melihat alur kerja perancangan dan hal yang dipelajari.</p>
+        </div>
+
+        <div class="filter-bar filter-bar-center" id="projectFilterBar">
+          <button class="filter-btn active" data-pfilter="all" data-i18n="pfilter_all">Semua</button>
+          <button class="filter-btn" data-pfilter="system" data-i18n="pfilter_system">Sistem Informasi</button>
+          <button class="filter-btn" data-pfilter="archive" data-i18n="pfilter_archive">Arsip Digital</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow" data-i18n="eyebrow_skills">03. Kompetensi</div>
+          <h2 data-i18n="title_skills">Keahlian Utama</h2>
+          <p data-i18n="sub_skills">Perpaduan keahlian teknis (hard skills) di bidang kearsipan serta kemampuan interpersonal (soft skills).</p>
+        </div>
+
+        <div class="two-col">
+          <div class="card skill-group reveal">
+            <h3><span>💻</span> <span data-i18n="hard_skills_title">Keahlian Teknis (Hard Skills)</span></h3>
+            <div class="skill-list" id="hardSkillsList"></div>
+          </div>
+          <div class="card skill-group reveal">
+            <h3><span>🤝</span> <span data-i18n="soft_skills_title">Keahlian Interpersonal (Soft Skills)</span></h3>
+            <div class="skill-list" id="softSkillsList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organization & Internship Experience (Alternating Vertical Timeline) -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head section-head-center reveal">
+          <div class="section-eyebrow" data-i18n="eyebrow_exp">04. Rekam Jejak</div>
+          <h2 data-i18n="title_exp">Pengalaman Organisasi &amp; Magang</h2>
+          <p data-i18n="sub_exp">Pengalaman kepemimpinan, kesekretariatan, kajian strategis, dan praktik lapangan di instansi kearsipan.</p>
+        </div>
+
+        <div class="org-timeline" id="orgInternshipList"></div>
+      </div>
+    </section>
+
+    <!-- Committee & Other Experiences -->
+    <section id="committee">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow" data-i18n="eyebrow_comm">05. Aktivitas Kampus</div>
+          <h2 data-i18n="title_comm">Kepanitiaan &amp; Pengalaman Lainnya</h2>
+          <p data-i18n="sub_comm">Klik kartu untuk melihat detail peran dan tanggung jawab.</p>
+        </div>
+
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Semua (15)</button>
+          <button class="filter-btn" data-filter="lead" data-i18n="filter_lead">PIC &amp; Steering</button>
+          <button class="filter-btn" data-filter="admin" data-i18n="filter_admin">Sekretaris &amp; Humas</button>
+          <button class="filter-btn" data-filter="ops" data-i18n="filter_ops">Acara, Keamanan &amp; Lainnya</button>
+        </div>
+
+        <div class="committee-grid" id="committeeGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow" data-i18n="eyebrow_contact">06. Mari Terhubung</div>
+          <h2 data-i18n="title_contact">Hubungi Saya</h2>
+          <p data-i18n="sub_contact">Terbuka untuk diskusi proyek kearsipan, perancangan sistem informasi sederhana, kolaborasi kegiatan, maupun peluang magang.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card reveal">
+            <h3 style="margin-bottom: 16px;" data-i18n="contact_info_title">Informasi Kontak</h3>
+            <div class="contact-item">
+              <div class="contact-item-info">
+                <small>Email</small>
+                <span>khoirun.nimah-2024@vokasi.unair.ac.id</span>
+              </div>
+              <button class="copy-btn" type="button" data-copy="khoirun.nimah-2024@vokasi.unair.ac.id" data-i18n="btn_copy">Salin</button>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-info">
+                <small>WhatsApp / Telepon</small>
+                <span>0858-1207-7608</span>
+              </div>
+              <button class="copy-btn" type="button" data-copy="0858-1207-7608" data-i18n="btn_copy">Salin</button>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-info">
+                <small data-i18n="label_loc">Domisili</small>
+                <span>Surabaya, Jawa Timur, Indonesia</span>
+              </div>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top: 16px;">
+              <a class="btn btn-primary" href="mailto:khoirun.nimah-2024@vokasi.unair.ac.id" data-i18n="btn_send_email">Kirim Email</a>
+              <a class="btn btn-outline" href="https://wa.me/6285812077608" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 style="margin-bottom: 16px;" data-i18n="form_title">Kirim Pesan Cepat</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="senderName" data-i18n="form_name">Nama Anda</label>
+                <input type="text" id="senderName" required />
+              </div>
+              <div class="form-group">
+                <label for="senderEmail" data-i18n="form_email">Email Anda</label>
+                <input type="email" id="senderEmail" required />
+              </div>
+              <div class="form-group">
+                <label for="senderMsg" data-i18n="form_msg">Pesan</label>
+                <textarea id="senderMsg" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="form_submit">Kirim Pesan via Email</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="yearNow"></span> Khoirun Ni’mah — <span data-i18n="footer_text">D4 Kearsipan dan Informasi Digital, Universitas Airlangga.</span></p>
+    </div>
+  </footer>
+
+  <!-- Detail Modal (Committee & Projects) -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close">&times;</button>
+      <span class="chip" id="modalBadge"></span>
+      <h3 id="modalTitle"></h3>
+      <div class="committee-role" id="modalRole"></div>
+      <div class="modal-date" id="modalDate"></div>
+      <p class="modal-desc" id="modalDesc" style="display:none;"></p>
+      <div class="modal-subtitle" id="modalSubtitle" style="display:none;"></div>
+      <ul class="exp-bullets" id="modalBullets"></ul>
+      <div class="modal-actions" id="modalActions" style="display:none; margin-top: 18px;">
+        <a id="modalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;" data-i18n="modal_open_doc">Lihat Dokumentasi Proyek ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
