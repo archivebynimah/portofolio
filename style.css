@@ -1411,3 +1411,84 @@ html, body {
     font-size: 16px; /* Cegah auto-zoom di iOS Safari */
   }
 }
+/* Perbaikan lebar & proporsi card proyek agar tidak terpotong */
+.projects-grid {
+  width: 100%;
+}
+.project-card {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.project-cover {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  padding: 0;
+  overflow: hidden;
+}
+.project-cover img,
+.project-cover-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.project-cover-badge {
+  z-index: 2;
+}
+.project-body {
+  min-width: 0;
+  width: 100%;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+.project-body h3,
+.project-body p,
+.project-meta-row,
+.project-meta-row span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 960px) {
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .projects-grid {
+    gap: 18px;
+  }
+  .project-card {
+    border-radius: 16px;
+  }
+  .project-cover {
+    aspect-ratio: 16 / 10;
+  }
+  .project-body {
+    padding: 16px;
+  }
+  .project-body h3 {
+    font-size: 1.05rem;
+    line-height: 1.35;
+  }
+  .project-body p {
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+  .project-meta-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .project-meta-row .detail-link {
+    align-self: flex-end;
+  }
+}
