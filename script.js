@@ -176,7 +176,7 @@ const i18n = {
 const projectsData = [
   {
     cat: 'system',
-    image: 'images/hmkid store.png', 
+    image: 'hmkid store.png', 
     coverClass: 'project-cover-sys',
     icon: '🛒',
     badge: { id: 'Sistem Informasi', en: 'Information Systems' },
@@ -206,7 +206,7 @@ const projectsData = [
   },
   {
     cat: 'system',
-    image: 'images/planigo.png',
+    image: 'planigo.png',
     coverClass: 'project-cover-crs',
     icon: '✈️',
     badge: { id: 'Sistem Informasi', en: 'Information Systems' },
@@ -236,7 +236,7 @@ const projectsData = [
   },
   {
     cat: 'system',
-    image: 'images/profile hmkid ua.png',
+    image: 'profile hmkid ua.png',
     coverClass: 'project-cover-sys',
     icon: '🌐',
     badge: { id: 'Sistem Informasi', en: 'Information Systems' },
@@ -266,7 +266,7 @@ const projectsData = [
   },
   {
     cat: 'archive',
-    image: 'images/preservasi arsip digital.png',
+    image: 'preservasi arsip digital.png',
     coverClass: 'project-cover-arc',
     icon: '📜',
     badge: { id: 'Arsip Digital', en: 'Digital Archives' },
