@@ -219,7 +219,7 @@ const projectsData = [
       id: 'Merancang sistem informasi berbasis website sebagai produk nyata (actual product) dari konsep bisnis yang dikembangkan oleh kelompok kami. Website bernama Planigo (akronim dari Plan Your Trip, Ready to Go) ini menyediakan fitur interaktif serta basis data informasi destinasi wisata, penginapan, kuliner, hingga mobilitas.',
       en: 'Designed a web-based information system as the actual product of our team’s business concept. Planigo (Plan Your Trip, Ready to Go) provides interactive features and a database of travel destinations, accommodations, culinary spots, and mobility options.'
     },
-    tools: 'ERD • XAMPP • VS Code • Canva • IDCloudHost',
+    tools: 'ERD • XAMPP • VS Code • Canva • Figma',
     link: 'https://drive.google.com/file/d/1ijoXFss3qb_ctjSVd4tAPdF6b_cdeL79/view?usp=drive_link',
     highlights: {
       id: [
@@ -249,16 +249,16 @@ const projectsData = [
       id: 'Merancang desain antarmuka dan alur kerja sistem (UI/UX) untuk website profil HMKID UNAIR Kabinet Sinergi Aksi menggunakan HTML, CSS, dan JavaScript.',
       en: 'Designed the user interface and system workflow (UI/UX) for the HMKID UNAIR Sinergi Aksi Cabinet profile website using HTML, CSS, and JavaScript.'
     },
-    tools: 'VS Code • Canva • Microsoft Edge',
+    tools: 'VS Code • Figma • Microsoft Edge',
     link: 'https://drive.google.com/drive/folders/1v_3Q5DtaoNyXBiOlCqKLERGe7VEyeW0I?usp=drive_link',
     highlights: {
       id: [
-        'Merancang desain antarmuka pengguna (UI) menggunakan Canva serta menyusun alur kerja sistem.',
+        'Merancang desain antarmuka pengguna (UI) menggunakan Figma serta menyusun alur kerja sistem.',
         'Membuat berkas HTML, CSS, dan JavaScript sesuai kebutuhan sistem.',
         'Membuka berkas HTML melalui Microsoft Edge untuk meninjau pratinjau (preview) tampilan website.'
       ],
       en: [
-        'Designed the user interface (UI) using Canva and outlined the system workflow.',
+        'Designed the user interface (UI) using Figma and outlined the system workflow.',
         'Built HTML, CSS, and JavaScript files according to the website requirements.',
         'Previewed and reviewed the rendered HTML pages using Microsoft Edge.'
       ]
@@ -302,14 +302,14 @@ const skillsData = {
       'Riset Akademik & Pengumpulan Data',
       'Pengarsipan Digital & Manajemen Informasi',
       'Microsoft Office (Word, Excel, PowerPoint)',
-      'Desain Grafis Dasar (Canva, CorelDraw)',
+      'Desain Grafis Dasar (Canva, CorelDraw, Figma)',
       'Perancangan & Pengembangan Sistem Informasi Dasar'
     ],
     en: [
       'Academic Research and Data Collection',
       'Digital Archiving and Information Management',
       'Microsoft Office (Word, Excel, PowerPoint)',
-      'Basic Graphic Design (Canva, CorelDraw)',
+      'Basic Graphic Design (Canva, CorelDraw, Figma)',
       'Basic Information System Design and Development'
     ]
   },
